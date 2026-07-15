@@ -8,3 +8,6 @@ dist/
 venv/
 .pytest_cache/
 *.whl
+
+# osEngineer sensitive local secrets
+.osengineer/secrets.env
